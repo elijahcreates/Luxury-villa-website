@@ -31,7 +31,7 @@ the settings. Only the website files are uploaded: `.vercelignore` excludes `too
 
 The site is open to search engines: `robots.txt` allows everything and points to
 `sitemap.xml`. Each page has its own title, meta description and canonical URL, and the
-home page has JSON-LD structured data (`VacationRental` + `WebSite`).
+home page has JSON-LD structured data (`House` + `WebSite`; Google's `VacationRental` type needs a street address, map coordinates and a listing ID, so add those and switch back if they become available).
 
 All absolute URLs use `https://luxuryvillaflorida.vercel.app`. **If the site moves to a
 custom domain**, find and replace that address in `index.html`, `terms.html`,
