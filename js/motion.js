@@ -94,8 +94,9 @@
   /* ---------- words light up as you read ---------- */
   document.querySelectorAll("[data-lightup]").forEach((p) => {
     const words = p.textContent.trim().split(/\s+/);
-    p.setAttribute("aria-label", p.textContent.trim());
-    p.innerHTML = words.map((w) => `<span class="lw" aria-hidden="true">${w}</span>`).join(" ");
+    const full = p.textContent.trim().replace(/[&<>]/g, (ch) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;" }[ch]));
+    p.innerHTML = `<span class="sr-only">${full}</span>` +
+      words.map((w) => `<span class="lw" aria-hidden="true">${w}</span>`).join(" ");
     gsap.fromTo(p.querySelectorAll(".lw"),
       { opacity: 0.16 },
       { opacity: 1, stagger: 0.08, ease: "none",

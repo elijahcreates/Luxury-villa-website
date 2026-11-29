@@ -566,7 +566,7 @@ p + p { margin-top: 1.1em; }
 .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1.3fr; gap: 48px; padding-bottom: 40px; }
 .brand-footer { color: #fff; margin-bottom: 20px; }
 .footer-brand p { max-width: 360px; }
-.site-footer h4 { color: #fff; font-size: 15px; letter-spacing: 0.005em; font-weight: 600; margin-bottom: 18px; }
+.site-footer h4, .site-footer .footer-title { color: #fff; font-size: 15px; letter-spacing: 0.005em; font-weight: 600; margin-bottom: 18px; }
 .footer-nav li + li { margin-top: 10px; }
 .footer-nav a { transition: color .3s; }
 .footer-nav a:hover { color: var(--gold-2); }
@@ -863,3 +863,6 @@ html.lenis, html.lenis body { height: auto; }
 /* magnetic buttons: let GSAP own the movement */
 .btn.is-magnetic { transition: color .4s var(--ease), border-color .4s var(--ease), box-shadow .4s var(--ease); }
 .btn.is-magnetic:hover { transform: none; }
+
+/* text only for screen readers and search engines (same words as shown on screen) */
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }

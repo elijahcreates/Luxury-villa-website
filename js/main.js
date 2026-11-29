@@ -16,32 +16,32 @@ const BOOKING_URL = "";
    size: "big" (2x2), "wide" (2x1), or "" (1x1)
    -------------------------------------------------------------------------- */
 const PHOTOS = [
-  { slug: "pool-lanai",            cat: "outdoor",   caption: "Private pool, spa & covered lanai",  w: 1672, size: "big", ws: [640, 1024, 1672] },
-  { slug: "exterior-front",        cat: "outdoor",   caption: "Welcome to the villa",               w: 1632, size: "wide", ws: [640, 1024, 1600, 1632] },
-  { slug: "kitchen",               cat: "living",    caption: "Fully equipped kitchen",             w: 1634, ws: [640, 1024, 1600, 1634] },
-  { slug: "home-theater",          cat: "fun",       caption: "Home theater",                       w: 1540, ws: [640, 1024, 1540] },
-  { slug: "living-room",           cat: "living",    caption: "Living room",                        w: 1536, size: "wide", ws: [640, 1024, 1536] },
-  { slug: "dining-room",           cat: "living",    caption: "Dining room",                        w: 1448, ws: [640, 1024, 1448] },
-  { slug: "game-room",             cat: "fun",       caption: "Game room",                          w: 1448, ws: [640, 1024, 1448] },
-  { slug: "bedroom-patio",         cat: "bedrooms",  caption: "Bedroom with patio access",          w: 1448, ws: [640, 1024, 1448] },
-  { slug: "bunk-room",             cat: "bedrooms",  caption: "Kids' bunk room",                    w: 1448, ws: [640, 1024, 1448] },
-  { slug: "bedroom-teal",          cat: "bedrooms",  caption: "Bedroom",                            w: 1448, size: "wide", ws: [640, 1024, 1448] },
-  { slug: "pool-deck-tall",        cat: "outdoor",   caption: "Pool deck, spa & sun loungers",     w: 1086, size: "tall", ws: [640, 1024, 1086] },
-  { slug: "bathroom-double-vanity",cat: "bathrooms", caption: "Bathroom with double vanity & tub",  w: 1645, size: "wide", ws: [640, 1024, 1600, 1645] },
+  { slug: "pool-lanai",            cat: "outdoor",   caption: "Private pool, spa & covered lanai",  w: 1672, size: "big", ws: [640, 1024, 1672], alt: "Private pool and spa behind the villa, with sun loungers, cornhole boards and a covered lanai" },
+  { slug: "exterior-front",        cat: "outdoor",   caption: "Welcome to the villa",               w: 1632, size: "wide", ws: [640, 1024, 1600, 1632], alt: "Front of the two-story villa with a paver driveway and two-car garage" },
+  { slug: "kitchen",               cat: "living",    caption: "Fully equipped kitchen",             w: 1634, ws: [640, 1024, 1600, 1634], alt: "Kitchen with dark wood cabinets, stainless steel appliances and an island with four bar stools" },
+  { slug: "home-theater",          cat: "fun",       caption: "Home theater",                       w: 1540, ws: [640, 1024, 1540], alt: "Home theater with a large screen, leather recliners and a concession stand mural" },
+  { slug: "living-room",           cat: "living",    caption: "Living room",                        w: 1536, size: "wide", ws: [640, 1024, 1536], alt: "Living room with a gray sectional sofa and sliding glass doors to the pool" },
+  { slug: "dining-room",           cat: "living",    caption: "Dining room",                        w: 1448, ws: [640, 1024, 1448], alt: "Dining room with a square white table for ten and a geometric chandelier" },
+  { slug: "game-room",             cat: "fun",       caption: "Game room",                          w: 1448, ws: [640, 1024, 1448], alt: "Game room with table tennis, foosball, an arcade machine and Disney character murals" },
+  { slug: "bedroom-patio",         cat: "bedrooms",  caption: "Bedroom with patio access",          w: 1448, ws: [640, 1024, 1448], alt: "Bedroom with a sliding glass door to the pool patio" },
+  { slug: "bunk-room",             cat: "bedrooms",  caption: "Kids' bunk room",                    w: 1448, ws: [640, 1024, 1448], alt: "Toy Story themed kids' bedroom with white bunk beds" },
+  { slug: "bedroom-teal",          cat: "bedrooms",  caption: "Bedroom",                            w: 1448, size: "wide", ws: [640, 1024, 1448], alt: "Bedroom with a teal accent wall and French doors" },
+  { slug: "pool-deck-tall",        cat: "outdoor",   caption: "Pool deck, spa & sun loungers",     w: 1086, size: "tall", ws: [640, 1024, 1086], alt: "Pool deck with the spa and sun loungers by the private pool" },
+  { slug: "bathroom-double-vanity",cat: "bathrooms", caption: "Bathroom with double vanity & tub",  w: 1645, size: "wide", ws: [640, 1024, 1600, 1645], alt: "Bathroom with a double vanity, glass shower and soaking tub" },
   // ---- shown after "View all photos" ----
-  { slug: "dining-living",         cat: "living",    caption: "Open-plan dining & living",          w: 1448, size: "wide", ws: [640, 1024, 1448] },
-  { slug: "bedroom-twin-beds",     cat: "bedrooms",  caption: "Bedroom",                            w: 1446, size: "wide", ws: [640, 1024, 1446] },
-  { slug: "kids-bedroom",          cat: "bedrooms",  caption: "Themed kids' bedroom",               w: 1448, ws: [640, 1024, 1448] },
-  { slug: "bedroom-navy",          cat: "bedrooms",  caption: "Bedroom",                            w: 1448, ws: [640, 1024, 1448] },
-  { slug: "bedroom-white",         cat: "bedrooms",  caption: "Bedroom",                            w: 1448, ws: [640, 1024, 1448] },
-  { slug: "bedroom-two-beds",      cat: "bedrooms",  caption: "Bedroom",                            w: 1448, ws: [640, 1024, 1448] },
-  { slug: "sitting-area",          cat: "living",    caption: "Sitting area",                       w: 1448, ws: [640, 1024, 1448] },
-  { slug: "workspace",             cat: "living",    caption: "Workspace",                          w: 1448, ws: [640, 1024, 1448] },
-  { slug: "laundry-room",          cat: "living",    caption: "Laundry room",                       w: 1109, ws: [640, 1024, 1109] },
-  { slug: "bathroom-vanity",       cat: "bathrooms", caption: "Bathroom",                           w: 1448, ws: [640, 1024, 1448] },
-  { slug: "bathroom-walk-in-shower",cat: "bathrooms",caption: "Bathroom",                           w: 1045, ws: [640, 1024, 1045] },
-  { slug: "bathroom-shower",       cat: "bathrooms", caption: "Bathroom",                           w: 1411, ws: [640, 1024, 1411] },
-  { slug: "bathroom-kids",         cat: "bathrooms", caption: "Bathroom",                           w: 1134, size: "wide", ws: [640, 1024, 1134] },
+  { slug: "dining-living",         cat: "living",    caption: "Open-plan dining & living",          w: 1448, size: "wide", ws: [640, 1024, 1448], alt: "Open-plan dining area with seating for ten and the living room beyond" },
+  { slug: "bedroom-twin-beds",     cat: "bedrooms",  caption: "Bedroom",                            w: 1446, size: "wide", ws: [640, 1024, 1446], alt: "Bedroom with two beds side by side and a tall upholstered headboard" },
+  { slug: "kids-bedroom",          cat: "bedrooms",  caption: "Themed kids' bedroom",               w: 1448, ws: [640, 1024, 1448], alt: "Star Wars themed kids' bedroom with two beds and a space mural" },
+  { slug: "bedroom-navy",          cat: "bedrooms",  caption: "Bedroom",                            w: 1448, ws: [640, 1024, 1448], alt: "Bedroom with a bright blue accent wall and large windows" },
+  { slug: "bedroom-white",         cat: "bedrooms",  caption: "Bedroom",                            w: 1448, ws: [640, 1024, 1448], alt: "Bedroom with a navy accent wall and a white upholstered bed" },
+  { slug: "bedroom-two-beds",      cat: "bedrooms",  caption: "Bedroom",                            w: 1448, ws: [640, 1024, 1448], alt: "Bedroom with two beds and a navy accent wall" },
+  { slug: "sitting-area",          cat: "living",    caption: "Sitting area",                       w: 1448, ws: [640, 1024, 1448], alt: "Sitting area with two navy leather armchairs and blue and gold artwork" },
+  { slug: "workspace",             cat: "living",    caption: "Workspace",                          w: 1448, ws: [640, 1024, 1448], alt: "Workspace with a glass desk and office chair" },
+  { slug: "laundry-room",          cat: "living",    caption: "Laundry room",                       w: 1109, ws: [640, 1024, 1109], alt: "Laundry room with a washer, dryer, ironing board and a crib" },
+  { slug: "bathroom-vanity",       cat: "bathrooms", caption: "Bathroom",                           w: 1448, ws: [640, 1024, 1448], alt: "Bathroom with a vanity, large mirror and glass shower" },
+  { slug: "bathroom-walk-in-shower",cat: "bathrooms",caption: "Bathroom",                           w: 1045, ws: [640, 1024, 1045], alt: "Bathroom with a round mirror, pedestal sink and walk-in shower" },
+  { slug: "bathroom-shower",       cat: "bathrooms", caption: "Bathroom",                           w: 1411, ws: [640, 1024, 1411], alt: "Toy Story themed bathroom with a glass shower and vanity" },
+  { slug: "bathroom-kids",         cat: "bathrooms", caption: "Bathroom",                           w: 1134, size: "wide", ws: [640, 1024, 1134], alt: "Star Wars themed bathroom with a shower and tub" },
 ];
 const INITIAL_COUNT = 4;
 const IMG = "assets/img/";
@@ -160,7 +160,7 @@ function makeTile(p) {
   btn.innerHTML = `
     <picture>
       <source type="image/webp" srcset="${srcset(p, 1600)}">
-      <img src="${IMG}${p.slug}.jpg${IMG_V}" alt="${p.caption}" loading="lazy" decoding="async">
+      <img src="${IMG}${p.slug}.jpg${IMG_V}" alt="${p.alt || p.caption}" loading="lazy" decoding="async">
     </picture>
     <span class="g-cap">${p.caption}${zoomIcon}</span>`;
   btn.addEventListener("click", () => openLightbox(visible.indexOf(p)));
@@ -295,7 +295,7 @@ function showSlide(i) {
     lbImg.srcset = img.srcset;
     lbImg.sizes = "100vw";
     lbImg.src = img.src;
-    lbImg.alt = p.caption;
+    lbImg.alt = p.alt || p.caption;
     requestAnimationFrame(() => lbImg.classList.remove("is-loading"));
   };
   img.decode ? img.decode().then(swap, swap) : (img.onload = swap);

@@ -27,9 +27,18 @@ the settings. Only the website files are uploaded: `.vercelignore` excludes `too
 - **From the command line:** `npx vercel` (creates a preview URL) and, later,
   `npx vercel --prod`.
 
-While it's a client preview, search engines are told not to index it
-(`X-Robots-Tag: noindex` in `vercel.json` plus `robots.txt`). **Before the real launch**,
-delete `robots.txt` and remove the `X-Robots-Tag` header.
+## SEO
+
+The site is open to search engines: `robots.txt` allows everything and points to
+`sitemap.xml`. Each page has its own title, meta description and canonical URL, and the
+home page has JSON-LD structured data (`VacationRental` + `WebSite`).
+
+All absolute URLs use `https://luxuryvillaflorida.vercel.app`. **If the site moves to a
+custom domain**, find and replace that address in `index.html`, `terms.html`,
+`privacy.html`, `robots.txt` and `sitemap.xml`, and update `<lastmod>` in the sitemap.
+
+Photos and `js/vendor/` are cached for a year (`vercel.json`). Photos are versioned with
+`?v=`; if a vendor library is ever updated, give the file a new name.
 
 ## Structure
 
